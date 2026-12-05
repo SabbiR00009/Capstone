@@ -1,0 +1,26 @@
+# Android / Gradle
+build/
+.gradle/
+.idea/
+.cxx/
+*.iml
+local.properties
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Model files (hosted on Hugging Face)
+*.gguf
+*.safetensors
+*.bin
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
